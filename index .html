@@ -110,15 +110,6 @@ letter-spacing:1.5px;font-weight:800;margin-bottom:28px;
 .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
 .hero-note{margin-top:55px;color:#929bc8;font-size:11px;letter-spacing:1px}
 .hero-art{position:relative;display:grid;place-items:center;min-height:390px}
-.art-circle{
-width:320px;height:320px;border:1px solid #ffffff25;
-border-radius:50%;position:absolute;
-}
-.art-circle:before,.art-circle:after{
-content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;
-inset:25px;
-}
-.art-circle:after{inset:-35px}
 .main-symbol{width:230px;position:relative;z-index:2;filter:drop-shadow(0 25px 35px #0008);animation:float 6s 1.6s ease-in-out infinite}
 .main-symbol polygon{opacity:0;animation:snap 1s cubic-bezier(.2,.9,.25,1.1) forwards}
 .main-symbol .a{--t:-70px,-50px;animation-delay:.1s}
@@ -126,11 +117,6 @@ inset:25px;
 .main-symbol .c{--t:0,90px;animation-delay:.45s}
 .main-symbol .d{--t:-60px,60px;animation-delay:.6s}
 .main-symbol .e{--t:60px,60px;animation-delay:.7s}
-.orbit{
-position:absolute;width:12px;height:12px;border-radius:50%;
-background:var(--orange);top:35px;right:55px;
-box-shadow:0 0 25px var(--orange)
-}
 .art-caption{
 position:absolute;bottom:5px;right:0;
 background:#ffffff12;border:1px solid #ffffff25;
@@ -284,7 +270,6 @@ flex-direction:column;align-items:stretch;gap:22px;
 .hero h1{font-size:54px;letter-spacing:-2px}
 .hero-text{font-size:14px}
 .hero-art{min-height:260px;order:-1}
-.art-circle{width:230px;height:230px}
 .main-symbol{width:160px}
 .art-caption{right:0;bottom:0}
 .intro-grid,.vision-grid,.identity-grid,.promise-grid{grid-template-columns:1fr;gap:30px}
@@ -366,7 +351,6 @@ We combine creativity, technology and strategic thinking to transform ideas into
 </div>
 
 <div class="hero-art">
-<div class="art-circle"><span class="orbit"></span></div>
 <svg class="main-symbol" viewBox="0 0 120 100" role="img" aria-label="MOLDWEBX M symbol">
 <polygon class="a" fill="#fff" points="0,0 38,0 60,30 30,52 0,74"/>
 <polygon class="b" fill="#E8601C" points="120,0 82,0 60,30 90,52 120,74"/>
